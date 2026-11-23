@@ -1,0 +1,6 @@
+a1 = int(input("请输入首项："))
+q = int(input("请输入公比："))
+n = int(input("请输入自然数n："))
+# 等比数列前n项和公式：Sn = a1*(q**n - 1)/(q - 1)
+sn = a1 * (q ** n - 1) / (q - 1)
+print("前n项和：", sn)

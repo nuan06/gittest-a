@@ -1,0 +1,15 @@
+name =str(input("qing请输入姓名：")) 
+age = int(input("请输入年龄："))
+score = float(input("请输入分数："))
+major = str(input("请输入专业："))
+# f-string格式化输出
+print("====学生信息====")
+print(f"姓名：{name}")
+print(f"年龄：{age}")
+print(f"专业：{major}")
+print(f"分数：{score:.2f}")
+# 输出表格样式（对齐）
+print("-----------------------------------------")
+print(f"{'姓名':<10}{'年龄':<6}{'专业':<20}{'成绩':<8}")
+print("-----------------------------------------")
+print(f"{name:<10}{age:<6}{major:<20}{score:<8.2f}")
